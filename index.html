@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Important Question ❤️</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            background-color: #ffe6f0;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 20px;
+            margin: 10px;
+            cursor: pointer;
+        }
+
+        #message {
+            font-size: 30px;
+            color: red;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Would you go on a date with me? ❤️</h1>
+
+    <button onclick="yesAnswer()">Yes</button>
+    <button id="noBtn" onmouseover="moveButton()">No</button>
+
+    <div id="message"></div>
+
+    <script>
+        function yesAnswer() {
+            document.getElementById("message").innerHTML =
+                "Awwwww, I love you ❤️";
+        }
+
+        function moveButton() {
+            const btn = document.getElementById("noBtn");
+            btn.style.position = "absolute";
+            btn.style.left = Math.random() * window.innerWidth + "px";
+            btn.style.top = Math.random() * window.innerHeight + "px";
+        }
+    </script>
+
+</body>
+</html>
